@@ -1,6 +1,6 @@
 # Bharathkumar K — Portfolio
 
-> Full Stack Developer | Java · Spring Boot · React.js · Angular | FinTech & Payments
+> Senior Software Engineer · Full Stack | Java · Spring Boot · React.js · Angular · AWS | FinTech & Payments
 
 🌐 **Live Site:** [bharathkumar-dev.netlify.app](https://bharathkumar-dev.netlify.app)
 
@@ -8,7 +8,7 @@
 
 ## 👨‍💻 About Me
 
-Full Stack Developer with 3.9 years of experience building secure, scalable FinTech applications. Skilled in Java & Spring Boot for backend microservices, and React.js & Angular for frontend development. Experienced in payment gateway integrations, cloud infrastructure on AWS, and PCI-DSS compliance.
+Senior Software Engineer at Promantus India with 4.6+ years of full stack experience building secure, scalable FinTech applications. Skilled in Java & Spring Boot for backend microservices, and React.js & Angular for frontend development. Experienced in payment gateway integrations, cloud infrastructure on AWS, PCI-DSS compliance, and OAuth2 / TOTP MFA authentication.
 
 ---
 
@@ -18,10 +18,11 @@ Full Stack Developer with 3.9 years of experience building secure, scalable FinT
 |---|---|
 | Backend | Java, Spring Boot, Microservices, REST APIs |
 | Frontend | React.js, Angular, JavaScript, TypeScript, HTML, CSS |
-| Cloud | AWS (Lambda, S3, SQS, ECS), Docker |
+| Cloud | AWS (Lambda, S3, SQS, ECS, Cognito / Amplify), Docker |
 | Database | SQL, PostgreSQL |
-| Tools | Git, Jira, Agile/Scrum, OAuth2 |
-| Integrations | NTTData, PayU, PhonePe, SkillPay, ISGPay, Xero, Sage, Microsoft NAV |
+| Security | PCI-DSS, OAuth2, TOTP MFA, AWS Well-Architected |
+| Tools | Git, Jira, Agile/Scrum, iText, FreeMarker |
+| Integrations | Payment gateways: NTTData, PayU, PhonePe, SkillPay, ISGPay · Payment processors: MoneyCorp, Nium, Revolut, Sokin · Accounting: Xero, Sage, Microsoft NAV |
 
 ---
 
