@@ -22,7 +22,7 @@ Senior Software Engineer at Promantus India with 4.6+ years of full stack experi
 | Database | SQL, PostgreSQL |
 | Security | PCI-DSS, OAuth2, TOTP MFA, AWS Well-Architected |
 | Tools | Git, Jira, Agile/Scrum, iText, FreeMarker |
-| Integrations | NTTData, PayU, PhonePe, SkillPay, ISGPay, Xero, Sage, Microsoft NAV |
+| Integrations | Payment gateways: NTTData, PayU, PhonePe, SkillPay, ISGPay · Payment processors: MoneyCorp, Nium, Revolut · Accounting: Xero, Sage, Microsoft NAV |
 
 ---
 
