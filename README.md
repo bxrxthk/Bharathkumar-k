@@ -8,7 +8,7 @@
 
 ## 👨‍💻 About Me
 
-Full Stack Developer with 3.9 years of experience building secure, scalable FinTech applications. Skilled in Java & Spring Boot for backend microservices, and React.js & Angular for frontend development. Experienced in payment gateway integrations, cloud infrastructure on AWS, and PCI-DSS compliance.
+Full Stack Developer with 4.6 years of experience building secure, scalable FinTech applications. Skilled in Java & Spring Boot for backend microservices, and React.js & Angular for frontend development. Experienced in payment gateway integrations, cloud infrastructure on AWS, and PCI-DSS compliance.
 
 ---
 
